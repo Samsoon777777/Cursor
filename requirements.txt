@@ -1,0 +1,12 @@
+ccxt
+pandas
+numpy
+requests
+ta
+tradingview-ta
+groq
+tensorflow
+scikit-learn
+joblib
+hmmlearn>=0.3.0
+scipy>=1.11.0
